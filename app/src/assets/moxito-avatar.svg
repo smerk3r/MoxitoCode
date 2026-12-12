@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9f4e3"/><stop offset=".52" stop-color="#8bded3"/><stop offset="1" stop-color="#9bb8ff"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".92"/><stop offset="1" stop-color="#d8fff1" stop-opacity=".62"/></linearGradient>
+ <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c9f46b"/><stop offset="1" stop-color="#5bbd82"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3d7c83" flood-opacity=".22"/></filter>
+</defs>
+<rect width="512" height="512" rx="116" fill="url(#bg)"/>
+<circle cx="390" cy="112" r="52" fill="#fff" opacity=".23"/><circle cx="104" cy="382" r="72" fill="#fff" opacity=".18"/>
+<g filter="url(#shadow)">
+ <path d="M170 155h174l-23 258a26 26 0 0 1-26 24h-76a26 26 0 0 1-26-24z" fill="url(#glass)" stroke="#fff" stroke-width="12"/>
+ <path d="M179 236h156l-15 172a18 18 0 0 1-18 16h-88a18 18 0 0 1-18-16z" fill="url(#drink)" opacity=".94"/>
+ <path d="M205 275c38-26 84 25 122-4l-9 102c-42 23-77-16-118 8z" fill="#eaff9b" opacity=".48"/>
+ <path d="M290 156l76-93" stroke="#f8ffff" stroke-width="13" stroke-linecap="round"/>
+ <path d="M180 217c-18-55 27-91 65-77 18-43 78-29 85 11 41 8 50 53 24 78-37 34-132 31-174-12z" fill="#55bd88" stroke="#eaffef" stroke-width="9"/>
+ <path d="M250 162c-7-32 19-51 40-40 20-23 49-6 44 18 26 9 23 37 2 47-30 14-74 7-86-25z" fill="#8de0a8" stroke="#f1fff3" stroke-width="7"/>
+ <circle cx="350" cy="181" r="48" fill="#d8ff72" stroke="#f7ffe5" stroke-width="9"/>
+ <circle cx="350" cy="181" r="34" fill="#b8ee4f"/><path d="M350 148v66M317 181h66M327 158l46 46M373 158l-46 46" stroke="#f6ffdc" stroke-width="5" opacity=".85"/>
+ <path d="M185 252h-28" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+</g>
+<text x="256" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="3">MOXITO</text>
+</svg>
