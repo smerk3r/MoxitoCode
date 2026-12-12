@@ -100,7 +100,8 @@ class Interpreter:
                     self.execute_block(body_indent)
                     if self.index < len(self.lines) and self.lines[self.index][1] == "иначе:" and self.lines[self.index][0] == indent:
                         self.index += 1
-                        self.execute_block(self.next_indent(indent, number))
+                        else_indent = self.next_indent(indent, number)
+                        self.skip_block(else_indent)
                 else:
                     self.skip_block(body_indent)
                     if self.index < len(self.lines) and self.lines[self.index][1] == "иначе:" and self.lines[self.index][0] == indent:
