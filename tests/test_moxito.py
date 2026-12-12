@@ -15,7 +15,7 @@ class MoxitoTests(unittest.TestCase):
         self.assertEqual(self.run_code('пусть x = 2 + 3\nпечатать(x * 2)'), "10\n")
 
     def test_if_else(self):
-        code = 'если 2 > 1:\n    печатать("да")\ иначе:\n    печатать("нет")'
+        code = 'если 2 > 1:\n    печатать("да")\nиначе:\n    печатать("нет")'
         self.assertEqual(self.run_code(code), "да\n")
 
     def test_while(self):
