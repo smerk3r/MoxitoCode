@@ -39,6 +39,8 @@ jobs:
           distribution: temurin
           java-version: '21'
       - run: npm install
+      - name: Prepare Android web assets
+        run: mkdir -p www && cp index.html www/index.html && cp -r src www/src
       - run: npx cap add android
       - run: node scripts/generate-icons.cjs
       - run: npx cap sync android
