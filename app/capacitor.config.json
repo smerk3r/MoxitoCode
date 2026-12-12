@@ -1,0 +1,6 @@
+{
+  "appId": "dev.moxito.code",
+  "appName": "MoxitoCode",
+  "webDir": ".",
+  "server": { "androidScheme": "https" }
+}
