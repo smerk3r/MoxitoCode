@@ -16,14 +16,31 @@
   "devDependencies": {
     "@capacitor/cli": "^7.4.3",
     "electron": "^37.2.6",
-    "electron-builder": "^26.0.12"
+    "electron-builder": "^26.0.12",
+    "sharp": "^0.34.3"
   },
   "build": {
     "appId": "dev.moxito.code",
     "productName": "MoxitoCode",
-    "directories": { "output": "dist" },
-    "files": ["index.html", "src/**/*", "electron/**/*", "capacitor.config.json"],
-    "win": { "target": "nsis", "artifactName": "MoxitoCode-Setup.exe" },
-    "nsis": { "oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true }
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "src/**/*",
+      "electron/**/*",
+      "capacitor.config.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "MoxitoCode-Setup.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
   }
 }
